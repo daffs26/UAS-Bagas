@@ -1,0 +1,23 @@
+node_modules/
+dist/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.cert
+*.pfx
+id_rsa*
+
+# Deployment & AI tooling protection
+.vercel/
+.agents
+.agents/
+.codegraph/
+.gemini/
+.cursor/
+.claude/
+.qoder/
+*.b64
